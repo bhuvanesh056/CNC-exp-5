@@ -77,8 +77,8 @@ int main()
 }
 ```
 # OUTPUT
+<img width="1600" height="1005" alt="761d9913-4b19-40a8-a908-8b287bbb93db" src="https://github.com/user-attachments/assets/d2c79e75-2a18-4c4c-8342-0fe3911dd808" />
 
- <img width="1600" height="1236" alt="WhatsApp Image 2026-12-09 at 10 59 13 AM" src="https://github.com/user-attachments/assets/4df8ac92-8711-40fa-be67-678105ee5a91" />
 
 # RESULT
 Thus, the Go-Back-N Sliding Window protocol with error control was successfully implemented and executed in C++ using Code::Blocks. The simulation was performed under different packet-loss conditions. It was observed that as packet loss increases, retransmissions increase while throughput and efficiency decrease. The protocol maintains reliable delivery by retransmitting lost packets. Hence, varying network conditions have a significant impact on the performance of the Sliding Window protocol.
@@ -142,7 +142,7 @@ printf("no error detected");
 }
 ``` 
 # OUTPUT:
-<img width="727" height="552" alt="image" src="https://github.com/user-attachments/assets/ddd49ef4-d88b-4b9f-b793-cafe8290963c" />
+<img width="1600" height="871" alt="7b2e8b65-f404-4582-8ddd-d78d73b89113" src="https://github.com/user-attachments/assets/d2770b38-c841-4869-8c27-d3c970467574" />
 
 
 # RESULT:
